@@ -1,8 +1,14 @@
 // ==UserScript==
 // @name         YouTube 首页卡片尺寸
 // @namespace    local.youtube.home.cards
-// @version      1.0
+// @version      1.1
 // @description  首页恢复较大的卡片，宽屏四列，窄屏自适应
+// @author       JesseBa1
+// @license      MIT
+// @homepageURL  https://github.com/JesseBa1/youtube-home-card-size
+// @supportURL   https://github.com/JesseBa1/youtube-home-card-size/issues
+// @downloadURL  https://raw.githubusercontent.com/JesseBa1/youtube-home-card-size/main/youtube-home-card-size.user.js
+// @updateURL    https://raw.githubusercontent.com/JesseBa1/youtube-home-card-size/main/youtube-home-card-size.user.js
 // @match        https://www.youtube.com/*
 // @run-at       document-start
 // @grant        none
